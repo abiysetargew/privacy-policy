@@ -1,87 +1,264 @@
+<!--
+  Paste this into https://github.com/abiysetargew/privacy-policy/blob/main/index.html
+  (click the pencil icon to edit), then click "Commit changes".
+
+  GitHub Pages rebuilds in about a minute.
+
+  WHY THIS FILE EXISTS
+  -------------------
+  The previous version of this page described a DIFFERENT app ("Holy
+  Bible") and said the app "does not request any internet permission" and
+  "operates fully offline". Wudase Mariam serves Google AdMob ads, uses
+  Supabase and sends notifications, so that description was inaccurate.
+
+  Google's "Misleading representation" policy requires a publisher's
+  privacy disclosures to be materially accurate. This page now describes
+  what Wudase Mariam actually does.
+
+  It is also written entirely in English, because Amharic is not on
+  Google's list of supported primary app languages and the app was
+  flagged for an "Unsupported language" policy violation.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - መፅሐፍ ቅዱስ (Holy Bible)</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            line-height: 1.6;
-            color: #333;
-        }
-        h1 { color: #2c3e50; border-bottom: 2px solid #D4A853; padding-bottom: 10px; }
-        h2 { color: #34495e; margin-top: 30px; }
-        .last-updated { color: #7f8c8d; font-style: italic; }
-        .section { margin-bottom: 20px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Wudase Mariam</title>
+  <meta name="description" content="How Wudase Mariam handles your data. Ads, analytics, notifications and data deletion.">
+  <style>
+    :root {
+      --bg: #fdfaf4;
+      --card: #ffffff;
+      --ink: #1f1c17;
+      --muted: #6b6155;
+      --line: #e6dfd1;
+      --accent: #8a6d3b;
+      --accent-soft: #f4ede0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header { margin-bottom: 32px; }
+    .brand {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 32px;
+      line-height: 1.2;
+      margin: 0 0 10px;
+    }
+    .updated { color: var(--muted); font-size: 14px; margin: 0; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 12px;
+      color: var(--accent);
+    }
+    p { margin: 0 0 12px; }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { margin: 0 0 12px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    .note {
+      background: var(--accent-soft);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 15px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 15px;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #16130f;
+        --card: #1f1b16;
+        --ink: #f0e9dd;
+        --muted: #a89d8b;
+        --line: #322c24;
+        --accent: #d8b273;
+        --accent-soft: #2a241c;
+      }
+    }
+  </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: August 2026</p>
+  <div class="wrap">
+    <header>
+      <span class="brand">Wudase Mariam</span>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 4 November 2026</p>
+    </header>
 
-    <div class="section">
-        <h2>Overview</h2>
-        <p><strong>መፅሐፍ ቅዱስ (Holy Bible)</strong> is a free Bible application for Ethiopian Orthodox Christians. This privacy policy explains how we handle your data.</p>
-    </div>
+    <section>
+      <h2>Overview</h2>
+      <p>
+        Wudase Mariam ("the App") is a free app for reading daily prayers
+        and reflections. This policy explains what the App does with your
+        data, and what it does not do.
+      </p>
+    </section>
 
-    <div class="section">
-        <h2>Data We Do NOT Collect</h2>
-        <ul>
-            <li>No personal information (name, email, phone)</li>
-            <li>No location data</li>
-            <li>No contact information</li>
-            <li>No financial information</li>
-            <li>No browsing history</li>
-        </ul>
-    </div>
+    <section>
+      <h2>Data we do not collect</h2>
+      <p>The App does not collect or transmit:</p>
+      <ul>
+        <li>Your name, email address or phone number</li>
+        <li>Your location or contacts</li>
+        <li>Your photos, files or media</li>
+        <li>Payment or financial information &mdash; the App has no purchases or subscriptions</li>
+      </ul>
+    </section>
 
-    <div class="section">
-        <h2>Data Stored Locally on Your Device</h2>
-        <p>The following data is stored ONLY on your device and never transmitted to external servers:</p>
-        <ul>
-            <li><strong>Bookmarks</strong> - Verses you save</li>
-            <li><strong>Highlights</strong> - Colored highlights on verses</li>
-            <li><strong>Notes</strong> - Personal notes you create</li>
-            <li><strong>Reading Progress</strong> - Your reading history</li>
-            <li><strong>Theme Preference</strong> - Dark/Light mode</li>
-            <li><strong>Language Preference</strong> - Selected Bible language</li>
-            <li><strong>Reading Plans</strong> - Your reading plan progress</li>
-        </ul>
-        <p>All local data can be deleted by clearing the app's data in your Android settings.</p>
-    </div>
+    <section>
+      <h2>Data stored on your device only</h2>
+      <p>
+        These items are saved locally on your device and are never sent to
+        our servers:
+      </p>
+      <ul>
+        <li>Reading progress and recently opened articles</li>
+        <li>Theme, font size and prayer language preferences</li>
+        <li>Morning and evening reminder settings</li>
+      </ul>
+      <p>You can erase all of it by clearing the App's storage in your Android settings.</p>
+    </section>
 
-    <div class="section">
-        <h2>Third-Party Services</h2>
-        <p>This app uses the following third-party libraries:</p>
-        <ul>
-            <li><strong>share_plus</strong> - Allows you to share Bible verses via other apps that you choose (WhatsApp, Telegram, etc.). Only invoked when you tap the share button.</li>
-        </ul>
-        <p>None of these services collect personal information from your use of this app.</p>
-    </div>
+    <section>
+      <h2>Advertising</h2>
+      <p>
+        The App displays advertisements served by <strong>Google AdMob</strong>.
+        Google and its advertising partners may use cookies, device
+        identifiers and location data to serve and measure ads, and may
+        share that data with their own partners. We do not receive that
+        data and we do not control how it is used.
+      </p>
+      <p>
+        Where required, we use Google's User Messaging Platform (UMP) to
+        ask for your consent before serving personalized ads. You can
+        change your choice at any time from
+        <strong>Settings &rarr; Manage Privacy Choices</strong> inside the
+        App.
+      </p>
+      <p>
+        You can also opt out of personalized advertising through
+        <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>
+        and review third-party vendors at
+        <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>.
+      </p>
+    </section>
 
-    <div class="section">
-        <h2>Offline Operation</h2>
-        <p>The Bible text, fonts, and all app content are bundled with the application. The app is designed to operate fully offline and does not require an internet connection for core functionality. The app does not request any internet permission.</p>
-    </div>
+    <section>
+      <h2>Content and analytics</h2>
+      <ul>
+        <li>
+          <strong>Supabase</strong> &mdash; used to deliver published
+          reflections to the App and to store anonymous usage analytics.
+          No name, email address or phone number is sent.
+        </li>
+        <li>
+          <strong>Firebase Cloud Messaging</strong> &mdash; used to deliver
+          the morning and evening reminders that you opt into. Tapping a
+          reminder opens the App.
+        </li>
+        <li>
+          <strong>Google Play services</strong> &mdash; used for the
+          reminder scheduling and for the ad and consent services described
+          above.
+        </li>
+      </ul>
+    </section>
 
-    <div class="section">
-        <h2>Children's Privacy</h2>
-        <p>This app does not collect any data from children or adults. It is safe for all ages.</p>
-    </div>
+    <section>
+      <h2>Children's privacy</h2>
+      <p>
+        The App is not directed at children under 13, and we do not
+        knowingly collect personal information from children. If you
+        believe a child has provided us with personal information,
+        contact us and we will delete it.
+      </p>
+    </section>
 
-    <div class="section">
-        <h2>Changes to This Policy</h2>
-        <p>We may update this privacy policy occasionally. Changes will be posted on this page with an updated date.</p>
-    </div>
+    <section>
+      <h2>Your choices</h2>
+      <ul>
+        <li>Turn the morning and evening reminders off inside the App.</li>
+        <li>Change your prayer language inside the App.</li>
+        <li>Change your ad personalization settings at
+          <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>.</li>
+        <li>Clear all locally stored data by clearing the App's storage.</li>
+      </ul>
+    </section>
 
-    <div class="section">
-        <h2>Contact</h2>
-        <p>If you have questions about this privacy policy, please contact us at:</p>
-        <p>Email: <a href="mailto:abiysetargewkenaw@gmail.com">abiysetargewkenaw@gmail.com</a></p>
-    </div>
+    <section>
+      <h2>Data deletion</h2>
+      <p>
+        You can request deletion of your data at any time by emailing us,
+        or use the self-service form below.
+      </p>
+      <p><a class="btn" href="data-deletion.html">Request data deletion</a></p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        If you have a question about this privacy policy, or need to reach
+        us, email
+        <a href="mailto:abiysetargewkenaw@gmail.com">abiysetargewkenaw@gmail.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>
+        We may update this policy from time to time. Any change will be
+        published on this page together with an updated date.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Wudase Mariam &mdash; abiysetargewkenaw@gmail.com
+    </footer>
+  </div>
 </body>
 </html>
